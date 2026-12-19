@@ -191,6 +191,6 @@ npm run test:api
 _Add desktop and mobile screenshots here after deployment._
 
 ## Deployment Links
-- **Frontend (Vercel)**: `<add-vercel-url>`
-- **Backend (Render)**: `<add-render-url>`
-- **GitHub Repository**: `<add-github-url>`
+- **Frontend (Vercel)**: `https://social-mini-app-mu.vercel.app/
+- **Backend (Render)**: `https://social-mini-app-m093.onrender.com
+- **GitHub Repository**: https://rashigarg04/social-mini-app
